@@ -1,0 +1,11 @@
+C:\Users\Rafael\source\repos\SomarNumeros\bin\Debug\SomarNumeros.exe.config
+C:\Users\Rafael\source\repos\SomarNumeros\bin\Debug\SomarNumeros.exe
+C:\Users\Rafael\source\repos\SomarNumeros\bin\Debug\SomarNumeros.pdb
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.csproj.AssemblyReference.cache
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.Form1.resources
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.Properties.Resources.resources
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.csproj.GenerateResource.cache
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.exe
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.pdb
+C:\Users\Rafael\source\repos\SomarNumeros\obj\Debug\SomarNumeros.Form2.resources
